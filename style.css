@@ -1,0 +1,16 @@
+.white, .black{
+    width: 250px;
+    height: 50px;
+}
+
+.road{
+    width: fit-content;
+}
+
+.buttons{
+    margin-left: 10px;
+}
+
+.a{
+    display: flex;
+}
